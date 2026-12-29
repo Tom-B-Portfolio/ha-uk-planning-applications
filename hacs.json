@@ -1,0 +1,5 @@
+{
+  "name": "UK Planning Applications",
+  "country": ["GB"],
+  "homeassistant": "2026.3.1"
+}

@@ -1,0 +1,60 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "You are already following this place."
+    },
+    "error": {
+      "invalid_email": "Enter a valid email address.",
+      "invalid_radius": "Choose a distance between 50 metres and 5 kilometres.",
+      "outside_uk": "Choose a place in the UK."
+    },
+    "step": {
+      "user": {
+        "data": {
+          "email": "Your email address",
+          "location": "Place and distance",
+          "name": "Name"
+        },
+        "data_description": {
+          "email": "PlanIt, the free service that provides the data, asks for this so it can contact you if your requests cause a problem. It is sent only to PlanIt.",
+          "location": "Drag the edge of the circle to change the distance. Start small: a town centre can have hundreds of applications.",
+          "name": "For example Home or School."
+        },
+        "description": "Follow planning applications around a place. The place and distance you choose are sent to PlanIt once a night.",
+        "title": "Choose a place"
+      }
+    }
+  },
+  "entity": {
+    "calendar": {
+      "comment_deadlines": {
+        "name": "Planning comment deadlines"
+      }
+    },
+    "event": {
+      "news": {
+        "name": "Planning news",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "decision": "Decision",
+              "new_application": "New application"
+            }
+          }
+        }
+      }
+    },
+    "sensor": {
+      "last_checked": {
+        "name": "Planning last checked"
+      },
+      "latest_application": {
+        "name": "Latest planning application"
+      },
+      "open_applications": {
+        "name": "Open planning applications",
+        "unit_of_measurement": "applications"
+      }
+    }
+  }
+}

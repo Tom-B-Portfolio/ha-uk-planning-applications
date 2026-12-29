@@ -1,0 +1,11 @@
+{
+  "entity": {
+    "calendar": { "comment_deadlines": { "default": "mdi:comment-alert-outline" } },
+    "event": { "news": { "default": "mdi:bullhorn-outline" } },
+    "sensor": {
+      "last_checked": { "default": "mdi:clock-check-outline" },
+      "latest_application": { "default": "mdi:home-plus-outline" },
+      "open_applications": { "default": "mdi:file-document-multiple-outline" }
+    }
+  }
+}

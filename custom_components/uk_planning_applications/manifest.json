@@ -1,0 +1,12 @@
+{
+  "domain": "uk_planning_applications",
+  "name": "UK Planning Applications",
+  "categories": ["local_services"],
+  "codeowners": ["@Tom-B-Portfolio"],
+  "config_flow": true,
+  "documentation": "https://github.com/Tom-B-Portfolio/ha-uk-planning-applications",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/Tom-B-Portfolio/ha-uk-planning-applications/issues",
+  "version": "0.1.0"
+}
